@@ -219,7 +219,8 @@ Patient clinical metadata (`condition`: `Healthy` vs. `Cirrhotic`) is derived pr
 ### Quality Control & Filtering Diagnostics
 | Pre-Filtering QC Grid (`SuppFig1A`) | Post-Filtering QC Grid (`SuppFig1A`) |
 | :---: | :---: |
-| ![Unfiltered QC](results/qc/SuppFig1A_Unfiltered.png) | ![Filtered QC](results/qc/SuppFig1A_Filtered.png) |
+| <img width="4200" height="4200" alt="SuppFig1A_Filtered" src="https://github.com/user-attachments/assets/ce57005a-f7ab-4f0d-b653-2e79c048e74b" />
+) | ![Filtered QC](results/qc/SuppFig1A_Filtered.png) |
 
 *Per-sample pre-filtering violin plots (`nFeature_RNA`, `nCount_RNA`, `pMT`) are available in [SuppFig1B.pdf](results/qc/SuppFig1B.pdf).*
 
