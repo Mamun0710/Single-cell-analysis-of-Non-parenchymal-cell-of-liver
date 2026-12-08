@@ -230,19 +230,32 @@ Patient clinical metadata (`condition`: `Healthy` vs. `Cirrhotic`) is derived pr
 ### Technical QC Covariates Across UMAP
 | `nFeature_RNA` | `nCount_RNA` | `pMT` | `pHB` | `pRP` |
 | :---: | :---: | :---: | :---: | :---: |
-| ![nFeature](results/qc/QC_UMAP_nFeature_RNA.png) | ![nCount](results/qc/QC_UMAP_nCount_RNA.png) | ![pMT](results/qc/QC_UMAP_pMT.png) | ![pHB](results/qc/QC_UMAP_pHB.png) | ![pRP](results/qc/QC_UMAP_pRP.png) |
+| ![nFeature]<img width="861" height="512" alt="umap n feature rna" src="https://github.com/user-attachments/assets/acf832e6-aa8b-4932-ba19-1571140563f1" />
+ | ![nCount]<img width="861" height="512" alt="n count rna umap" src="https://github.com/user-attachments/assets/db0a4882-5877-416e-bb8f-3b51c4c7c306" />
+ | ![pMT]<img width="861" height="512" alt="pmt umap" src="https://github.com/user-attachments/assets/7c6a403d-5b91-4951-a435-67328536e3d5" />
+ | ![pHB]<img width="861" height="512" alt="phb umap" src="https://github.com/user-attachments/assets/ab81cf66-1600-4f59-9c7c-e2a847943d85" />
+ | ![pRP]<img width="861" height="512" alt="prp umap" src="https://github.com/user-attachments/assets/f0adadef-7a96-495c-9b6e-de9e425efe9c" />
+ |
 
 ### Dimensionality Reduction & Clustering Granularity
 | PCA ElbowPlot (PC 1–50) | Resolution 0.4 | Resolution 0.5 | Resolution 1.0 |
 | :---: | :---: | :---: | :---: |
-| ![ElbowPlot](results/clustering/PCA_ElbowPlot.png) | ![Res 0.4](results/clustering/Cluster_UMAP_res0.4.png) | ![Res 0.5](results/clustering/Cluster_UMAP_res0.5.png) | ![Res 1.0](results/clustering/Cluster_UMAP_res1.0.png) |
+| ![ElbowPlot]<img width="861" height="512" alt="standard deviation" src="https://github.com/user-attachments/assets/369d7704-d099-4abd-8aa0-a297cf78ec6f" />
+| ![Res 0.4]<img width="861" height="512" alt="resolution 0 4 umap" src="https://github.com/user-attachments/assets/497b85ea-5a07-4a2b-807f-2591d99b070d" />
+ | ![Res 0.5]<img width="861" height="512" alt="resolution 0 5 umap" src="https://github.com/user-attachments/assets/ca14c9e2-2302-41c0-b779-c06acb3925cf" />
+ | ![Res 1.0]<img width="861" height="512" alt="resolution 1  umap" src="https://github.com/user-attachments/assets/6c1ebb24-b919-4271-9bfe-c0926de4a709" />
+ |
 
 ### Global Harmony-Integrated Atlas (Figure 1)
 | Disease Condition (`Fig1B`) | Patient Integration (`Fig1C`) | Major Cell Compartments (`Fig1D`) |
 | :---: | :---: | :---: |
-| ![Condition UMAP](results/Fig1B_Condition.png) | ![Patient UMAP](results/Fig1C_Patient.png) | ![Cell Types UMAP](results/Fig1D_UMAP_CellTypes.png) |
+| ![Condition UMAP]<img width="1771" height="1771" alt="Fig1B_Condition" src="https://github.com/user-attachments/assets/6fbcaa22-2f3b-4a75-a1cb-80cd8e847ad0" />
+) | ![Patient UMAP]<img width="1771" height="1771" alt="Fig1C_Patient" src="https://github.com/user-attachments/assets/c67e72c3-4cfd-4eb5-8f75-f3a45ee355fb" />
+ | ![Cell Types UMAP]<img width="1771" height="1771" alt="Fig1D_UMAP_CellTypes" src="https://github.com/user-attachments/assets/ac71ed58-6c98-4631-839e-c332bff65c68" />
+ |
 
-*Per-patient relative cell-type proportions are available in [Fig1D_Barplot.pdf](results/Fig1D_Barplot.pdf).*
+*Per-patient relative cell-type proportions are available in [Fig1D_Barplot.pdf][Fig1D_Barplot.pdf](https://github.com/user-attachments/files/36042980/Fig1D_Barplot.pdf)
+.*
 
 ---
 
