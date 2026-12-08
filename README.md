@@ -254,7 +254,8 @@ Patient clinical metadata (`condition`: `Healthy` vs. `Cirrhotic`) is derived pr
  | ![Cell Types UMAP]<img width="1771" height="1771" alt="Fig1D_UMAP_CellTypes" src="https://github.com/user-attachments/assets/ac71ed58-6c98-4631-839e-c332bff65c68" />
  |
 
-*Per-patient relative cell-type proportions are available in [Fig1D_Barplot.pdf][Fig1D_Barplot.pdf](https://github.com/user-attachments/files/36042980/Fig1D_Barplot.pdf)
+*Per-patient relative cell-type proportions are available in [Fig1D_Barplot.pdf][Fig1D_Barplot.pdf][Fig1D_Barplot.pdf](https://github.com/user-attachments/files/36043190/Fig1D_Barplot.pdf)
+)
 .*
 
 ---
