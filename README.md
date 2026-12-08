@@ -201,62 +201,29 @@ Patient clinical metadata (`condition`: `Healthy` vs. `Cirrhotic`) is derived pr
 
 ---
 
-## 6. Generated Outputs & Visual Gallery
-
-| File | Description |
-| :--- | :--- |
-| `results/qc/SuppFig1A_Unfiltered.png` | 12-panel pre-filtering QC scatter and violin diagnostics |
-| `results/qc/SuppFig1A_Filtered.png` | 12-panel post-filtering QC verification |
-| `results/qc/SuppFig1B.pdf` | Per-sample log-scaled violin plots (`nFeature_RNA`, `nCount_RNA`, `pMT`) |
-| `results/qc/QC_UMAP_*.png` | UMAP overlays of `nFeature_RNA`, `nCount_RNA`, `pMT`, `pHB`, and `pRP` |
-| `results/clustering/PCA_ElbowPlot.png` | Principal component standard deviation curve (PC 1–50) |
-| `results/clustering/Cluster_UMAP_res*.png` | Global clustering comparison across resolutions `0.4`, `0.5`, and `1.0` |
-| `results/Fig1B_Condition.png` | Global Harmony-integrated UMAP colored by condition (`Healthy` vs. `Cirrhotic`) |
-| `results/Fig1C_Patient.png` | Global UMAP colored by patient sample ID (`HP1A`–`CP3`) |
-| `results/Fig1D_UMAP_CellTypes.png` | Global UMAP annotated by major cell compartments (`SCT_snn_res.0.2`) |
-| `results/Fig1D_Barplot.pdf` | Per-patient relative cell-type abundance stacked bar chart |
-
 ### Quality Control & Filtering Diagnostics
 | Pre-Filtering QC Grid (`SuppFig1A`) | Post-Filtering QC Grid (`SuppFig1A`) |
 | :---: | :---: |
-| <img width="4200" height="4200" alt="SuppFig1A_Unfiltered" src="https://github.com/user-attachments/assets/a05083df-0e59-441b-ac18-601d44d4a0ce" />
- | <img width="4200" height="4200" alt="SuppFig1A_Filtered" src="https://github.com/user-attachments/assets/5f664b75-8a64-498a-b10f-301514fa4d04" />
- |
+| ![SuppFig1A_Unfiltered](https://github.com/user-attachments/assets/a05083df-0e59-441b-ac18-601d44d4a0ce) | ![SuppFig1A_Filtered](https://github.com/user-attachments/assets/5f664b75-8a64-498a-b10f-301514fa4d04) |
 
-*Per-sample pre-filtering violin plots (`nFeature_RNA`, `nCount_RNA`, `pMT`) are available in [SuppFig1B.pdf](
-[SuppFig1B.pdf](https://github.com/user-attachments/files/36042542/SuppFig1B.pdf)
-)*
+*Per-sample pre-filtering violin plots (`nFeature_RNA`, `nCount_RNA`, `pMT`) are available in [SuppFig1B.pdf](https://github.com/user-attachments/files/36042542/SuppFig1B.pdf).*
 
 ### Technical QC Covariates Across UMAP
 | `nFeature_RNA` | `nCount_RNA` | `pMT` | `pHB` | `pRP` |
 | :---: | :---: | :---: | :---: | :---: |
-| ![nFeature]<img width="861" height="512" alt="umap n feature rna" src="https://github.com/user-attachments/assets/acf832e6-aa8b-4932-ba19-1571140563f1" />
- | ![nCount]<img width="861" height="512" alt="n count rna umap" src="https://github.com/user-attachments/assets/db0a4882-5877-416e-bb8f-3b51c4c7c306" />
- | ![pMT]<img width="861" height="512" alt="pmt umap" src="https://github.com/user-attachments/assets/7c6a403d-5b91-4951-a435-67328536e3d5" />
- | ![pHB]<img width="861" height="512" alt="phb umap" src="https://github.com/user-attachments/assets/ab81cf66-1600-4f59-9c7c-e2a847943d85" />
- | ![pRP]<img width="861" height="512" alt="prp umap" src="https://github.com/user-attachments/assets/f0adadef-7a96-495c-9b6e-de9e425efe9c" />
- |
+| ![nFeature](https://github.com/user-attachments/assets/acf832e6-aa8b-4932-ba19-1571140563f1) | ![nCount](https://github.com/user-attachments/assets/db0a4882-5877-416e-bb8f-3b51c4c7c306) | ![pMT](https://github.com/user-attachments/assets/7c6a403d-5b91-4951-a435-67328536e3d5) | ![pHB](https://github.com/user-attachments/assets/ab81cf66-1600-4f59-9c7c-e2a847943d85) | ![pRP](https://github.com/user-attachments/assets/f0adadef-7a96-495c-9b6e-de9e425efe9c) |
 
 ### Dimensionality Reduction & Clustering Granularity
 | PCA ElbowPlot (PC 1–50) | Resolution 0.4 | Resolution 0.5 | Resolution 1.0 |
 | :---: | :---: | :---: | :---: |
-| ![ElbowPlot]<img width="861" height="512" alt="standard deviation" src="https://github.com/user-attachments/assets/369d7704-d099-4abd-8aa0-a297cf78ec6f" />
-| ![Res 0.4]<img width="861" height="512" alt="resolution 0 4 umap" src="https://github.com/user-attachments/assets/497b85ea-5a07-4a2b-807f-2591d99b070d" />
- | ![Res 0.5]<img width="861" height="512" alt="resolution 0 5 umap" src="https://github.com/user-attachments/assets/ca14c9e2-2302-41c0-b779-c06acb3925cf" />
- | ![Res 1.0]<img width="861" height="512" alt="resolution 1  umap" src="https://github.com/user-attachments/assets/6c1ebb24-b919-4271-9bfe-c0926de4a709" />
- |
+| ![ElbowPlot](https://github.com/user-attachments/assets/369d7704-d099-4abd-8aa0-a297cf78ec6f) | ![Res 0.4](https://github.com/user-attachments/assets/497b85ea-5a07-4a2b-807f-2591d99b070d) | ![Res 0.5](https://github.com/user-attachments/assets/ca14c9e2-2302-41c0-b779-c06acb3925cf) | ![Res 1.0](https://github.com/user-attachments/assets/6c1ebb24-b919-4271-9bfe-c0926de4a709) |
 
 ### Global Harmony-Integrated Atlas (Figure 1)
 | Disease Condition (`Fig1B`) | Patient Integration (`Fig1C`) | Major Cell Compartments (`Fig1D`) |
 | :---: | :---: | :---: |
-| ![Condition UMAP]<img width="1771" height="1771" alt="Fig1B_Condition" src="https://github.com/user-attachments/assets/6fbcaa22-2f3b-4a75-a1cb-80cd8e847ad0" />
-) | ![Patient UMAP]<img width="1771" height="1771" alt="Fig1C_Patient" src="https://github.com/user-attachments/assets/c67e72c3-4cfd-4eb5-8f75-f3a45ee355fb" />
- | ![Cell Types UMAP]<img width="1771" height="1771" alt="Fig1D_UMAP_CellTypes" src="https://github.com/user-attachments/assets/ac71ed58-6c98-4631-839e-c332bff65c68" />
- |
+| ![Condition UMAP](https://github.com/user-attachments/assets/6fbcaa22-2f3b-4a75-a1cb-80cd8e847ad0) | ![Patient UMAP](https://github.com/user-attachments/assets/c67e72c3-4cfd-4eb5-8f75-f3a45ee355fb) | ![Cell Types UMAP](https://github.com/user-attachments/assets/ac71ed58-6c98-4631-839e-c332bff65c68) |
 
-*Per-patient relative cell-type proportions are available in [Fig1D_Barplot.pdf][Fig1D_Barplot.pdf][Fig1D_Barplot.pdf](https://github.com/user-attachments/files/36043190/Fig1D_Barplot.pdf)
-)
-.*
+*Per-patient relative cell-type proportions are available in [Fig1D_Barplot.pdf](https://github.com/user-attachments/files/36043190/Fig1D_Barplot.pdf).*
 
 ---
 
