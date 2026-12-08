@@ -219,10 +219,13 @@ Patient clinical metadata (`condition`: `Healthy` vs. `Cirrhotic`) is derived pr
 ### Quality Control & Filtering Diagnostics
 | Pre-Filtering QC Grid (`SuppFig1A`) | Post-Filtering QC Grid (`SuppFig1A`) |
 | :---: | :---: |
-| <img width="4200" height="4200" alt="SuppFig1A_Filtered" src="https://github.com/user-attachments/assets/ce57005a-f7ab-4f0d-b653-2e79c048e74b" />
-) | ![Filtered QC](results/qc/SuppFig1A_Filtered.png) |
+| <img width="4200" height="4200" alt="SuppFig1A_Unfiltered" src="https://github.com/user-attachments/assets/a05083df-0e59-441b-ac18-601d44d4a0ce" />
+ | <img width="4200" height="4200" alt="SuppFig1A_Filtered" src="https://github.com/user-attachments/assets/5f664b75-8a64-498a-b10f-301514fa4d04" />
+ |
 
-*Per-sample pre-filtering violin plots (`nFeature_RNA`, `nCount_RNA`, `pMT`) are available in [SuppFig1B.pdf](results/qc/SuppFig1B.pdf).*
+*Per-sample pre-filtering violin plots (`nFeature_RNA`, `nCount_RNA`, `pMT`) are available in [SuppFig1B.pdf](
+[SuppFig1B.pdf](https://github.com/user-attachments/files/36042542/SuppFig1B.pdf)
+)*
 
 ### Technical QC Covariates Across UMAP
 | `nFeature_RNA` | `nCount_RNA` | `pMT` | `pHB` | `pRP` |
