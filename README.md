@@ -1,4 +1,7 @@
 # Single-Cell Analysis of Non-Parenchymal Cells of the Human Liver
+[![R](https://img.shields.io/badge/R-%3E%3D4.3.0-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
+[![Seurat](https://img.shields.io/badge/Seurat-v5-2E8B57)](https://satijalab.org/seurat/)
+![Status](https://img.shields.io/badge/Stage-Phase%201%20Complete%20%28QC%20%26%20Global%20Clustering%29-orange)
 
 A reproducible **R / Seurat (v5)** single-cell RNA sequencing (scRNA-seq) pipeline analyzing non-parenchymal and parenchymal cellular remodeling across healthy and cirrhotic human livers, with a downstream focus on **Liver Sinusoidal Endothelial Cell (LSEC)** and **Hepatic Stellate Cell (HSC) / Mesenchymal** crosstalk in the fibrotic vascular niche.
 
